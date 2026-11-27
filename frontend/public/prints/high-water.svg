@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490">
+  <defs><pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#233e40" opacity=".45"/></pattern><pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0h6" stroke="#446d68" stroke-width="2"/></pattern><filter id="grain"><feTurbulence baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/></filter></defs>
+  <path fill="#adc0ae" d="M0 0h720v490H0z"/><path fill="url(#dots)" d="M0 0h720v320H0z"/>
+  <circle cx="266" cy="136" r="81" fill="#f6d9a4"/><circle cx="265" cy="136" r="80" fill="url(#lines)" opacity=".25"/>
+  <path d="m516 136-390 62 390-51z" fill="#f4dfad" opacity=".75"/>
+  <path d="M0 255q92-22 170 1t138-3q76-27 132-17t101 4q111-30 179-18v268H0z" fill="#557f79"/>
+  <path d="m367 269 112-48 18-1 20-13 67 1 54 18 82-8v85H367z" fill="#294747"/>
+  <path d="m508 213 10-73h19l10 73z" fill="#f2d4a0"/><path d="m514 168 25 7 3 16-30-9z" fill="#ae5840"/>
+  <path fill="#233b39" d="M511 140h32v4h-32zm4-17 12-9 13 9zm3 1h3v15h-3zm15 0h3v15h-3zm-6 69h5v14h-5zm20 19v-16l16-8 15 8v16z"/>
+  <g fill="none" stroke="#335859" stroke-width="3"><path d="m84 127 8-3 7 5 9-6 8 1m79 46 6-2 5 3 7-5m215-68 6-2 6 3 6-5"/></g>
+  <path d="M0 293q75 7 170-6t184 11q80 16 146-5t220-24v221H0z" fill="#355e5c"/><path d="M0 359q129-30 207-12t183 5q75-6 147-37t183-14v189H0z" fill="#203e40"/><path d="M0 387q96-11 182-5t201 24q95 10 180-26t157-30v140H0z" fill="#172e32"/>
+  <g fill="none" stroke="#c0c8ab" opacity=".75"><path d="M0 292q83 7 164-5m57-3 31 2m225 12q56-13 78-20m46-5 40-4M16 340l47-7m10-2 22-2m218 27 56-3m120-22 42-17m55-15 58-2m-394 93 40 7m124 3 58-9m31-10 24-9m24-11 38-11" stroke-width="2"/></g><path opacity=".16" fill="#eee" filter="url(#grain)" d="M0 0h720v490H0z" style="mix-blend-mode:soft-light"/>
+</svg>
